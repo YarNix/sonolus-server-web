@@ -6,5 +6,27 @@
     "logIn": "Click the following link to sign in with Sonolus.",
     "logInTimedOut": "Sign in timed out.",
     "logInRetry": "Retry",
-    "notFound": "The page you are looking for is not here :("
+    "notFound": "The page you are looking for is not here :(",
+    "watchLoading": {
+        "line": "Loading {item}...",
+        "preparing": "Preparing...",
+        "item": {
+            "level": "level data",
+            "music": "music",
+            "engineWatch": "engine watch data",
+            "engineConfiguration": "engine configuration",
+            "engineRom": "engine ROM",
+            "skinData": "skin data",
+            "skinTexture": "skin texture",
+            "effectData": "effect data",
+            "effectAudio": "effect audio",
+            "particleData": "particle data",
+            "particleTexture": "particle texture",
+            "backgroundImage": "background image",
+            "backgroundData": "background data",
+            "backgroundConfiguration": "background configuration",
+            "replayData": "replay data",
+            "replayConfiguration": "replay configuration"
+        }
+    }
 }
