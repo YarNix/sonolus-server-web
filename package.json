@@ -9,10 +9,12 @@
     "check-type": "vue-tsc --build --force",
     "check-lint": "eslint .",
     "check-format": "prettier . --check",
-    "build": "vite build"
+    "build": "vite build",
+    "test": "vitest run"
   },
   "dependencies": {
     "@sonolus/core": "~7.16.0",
+    "@untitledcharts/sonolus-next-rush-preview": "https://github.com/UntitledCharts/sonolus-next-rush-preview/releases/download/v0.17.0/untitledcharts-sonolus-next-rush-preview-0.17.0.tgz",
     "vue": "^3.5.44",
     "vue-router": "^5.4.0"
   },
@@ -22,11 +24,13 @@
     "@tsconfig/node22": "^22.0.6",
     "@types/node": "^22.20.5",
     "@vitejs/plugin-vue": "^6.0.10",
+    "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "autoprefixer": "^10.6.1",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-vue": "^10.11.1",
+    "happy-dom": "^21.0.4",
     "prettier": "^3.9.10",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
@@ -34,6 +38,7 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.72.0",
     "vite": "^8.3.5",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.3.13"
   }
 }
