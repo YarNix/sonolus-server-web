@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import AppButton from '@/components/AppButton.vue'
 import ViewSection from '@/components/ViewSection.vue'
 import ItemCard from '@/components/cards/ItemCard.vue'
 import { i18n } from '@/i18n'
 import type { ViewEmit } from '@/views/BaseView'
 import type { ItemDetailsViewProps } from '@/views/details/ItemDetailsView'
+import IconVideo from '@/watch/icons/IconVideo.vue'
 import SimpleItemDetailsView from './SimpleItemDetailsView.vue'
 
 defineProps<ItemDetailsViewProps<'level'>>()
@@ -17,6 +19,12 @@ defineEmits<ViewEmit>()
         @reload="$emit('reload')"
         @overlay="$emit('overlay', $event)"
     >
+        <template #buttons>
+            <AppButton :icon="IconVideo" :to="{ name: 'level-watch', params: { name } }">
+                {{ i18n.watch }}
+            </AppButton>
+        </template>
+
         <ViewSection :title="i18n.routes.server.details.level.engine.title">
             <ItemCard type="engine" :item="data.item.engine" />
         </ViewSection>

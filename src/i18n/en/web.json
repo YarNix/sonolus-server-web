@@ -7,6 +7,7 @@
     "logInTimedOut": "Sign in timed out.",
     "logInRetry": "Retry",
     "notFound": "The page you are looking for is not here :(",
+    "watch": "Watch",
     "watchError": {
         "file": "Failed to load {0} of \"{1}\".",
         "player": "Failed to create the player for \"{0}\"."

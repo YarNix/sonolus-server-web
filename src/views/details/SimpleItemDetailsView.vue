@@ -25,7 +25,10 @@ defineEmits<ViewEmit>()
         <div class="relative size-150 sm:size-180">
             <ItemThumbnail :type :item="data.item" full-size />
         </div>
-        <OpenInSonolus />
+        <div class="flex flex-col gap-10 sm:gap-12">
+            <slot name="buttons" />
+            <OpenInSonolus />
+        </div>
     </div>
 
     <ItemActions v-bind="$props" @reload="$emit('reload')" @overlay="$emit('overlay', $event)" />
