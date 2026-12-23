@@ -7,6 +7,10 @@
     "logInTimedOut": "Sign in timed out.",
     "logInRetry": "Retry",
     "notFound": "The page you are looking for is not here :(",
+    "watchError": {
+        "file": "Failed to load {0} of \"{1}\".",
+        "player": "Failed to create the player for \"{0}\"."
+    },
     "watchLoading": {
         "line": "Loading {item}...",
         "preparing": "Preparing...",
@@ -41,6 +45,55 @@
         "sfxVolume": "SFX volume"
     },
     "watchSettings": {
-        "open": "Settings"
+        "title": "General Settings",
+        "open": "Settings",
+        "close": "Close",
+        "showFps": "Show FPS",
+        "resources": "Engine resources",
+        "options": "Engine options",
+        "tapIndicator": "Tap indicator",
+        "breakdown": "Judgment breakdown",
+        "apply": "Apply",
+        "cancel": "Cancel",
+        "levelOwn": "Level's own",
+        "otherOptions": "Other",
+        "tap": {
+            "enabled": "Show tap indicators",
+            "skin": "Style",
+            "size": "Size",
+            "opacity": "Opacity",
+            "color": "Color",
+            "outline": "Outline",
+            "motion": "Motion",
+            "trail": "Trail length",
+            "trailStyle": "Trail style",
+            "release": "On release"
+        },
+        "choice": {
+            "sonolus": "Sonolus",
+            "thin": "Thin",
+            "glow": "Glow",
+            "filled": "Filled",
+            "dot": "Dot",
+            "solid": "Solid",
+            "recorded": "Recorded",
+            "smooth": "Smooth",
+            "even": "Even",
+            "taper": "Taper",
+            "fade": "Fade",
+            "taperFade": "Taper and fade",
+            "off": "Off",
+            "none": "None",
+            "shrink": "Shrink",
+            "expand": "Expand"
+        },
+        "resetAll": "Reset all"
+    },
+    "watchResources": {
+        "skin": "Skin",
+        "effect": "Effect",
+        "particle": "Particle",
+        "loading": "Loading...",
+        "error": "The server's skins, effects and particles can't be read."
     }
 }

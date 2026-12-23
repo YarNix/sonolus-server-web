@@ -14,6 +14,7 @@ import NotFoundView from '@/views/NotFoundView.vue'
 import type { Component } from 'vue'
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 import ItemDetailsView from './views/details/ItemDetailsView.vue'
+import WatchView from './watch/WatchView.vue'
 
 const defineRoutes = (
     ...routes: {
@@ -104,6 +105,19 @@ export const router = createRouter({
                 props: { type },
             },
         ]),
+
+        {
+            name: 'level-watch',
+            path: `/${paths.level}/:name/watch`,
+            component: WatchView,
+            props: { type: 'level' },
+        },
+        {
+            name: 'replay-watch',
+            path: `/${paths.replay}/:name/watch`,
+            component: WatchView,
+            props: { type: 'replay' },
+        },
 
         { name: 'notFound', path: '/:_(.*)', component: NotFoundView },
     ),
