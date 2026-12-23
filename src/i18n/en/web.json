@@ -28,5 +28,19 @@
             "replayData": "replay data",
             "replayConfiguration": "replay configuration"
         }
+    },
+    "watchControls": {
+        "play": "Play",
+        "pause": "Pause",
+        "stop": "Stop",
+        "fullscreen": "Fullscreen",
+        "back": "Back",
+        "showControls": "Show controls",
+        "seekMode": "Seek buttons",
+        "musicVolume": "Music volume",
+        "sfxVolume": "SFX volume"
+    },
+    "watchSettings": {
+        "open": "Settings"
     }
 }
